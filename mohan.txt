@@ -1,0 +1,78 @@
+Mohan Vamshi T S
++919008076743 — tsmohanv6@gmail.com — linkedin.com/in/mohan-vamshi-ts-77a851a8 — Bengaluru, India
+
+Experience
+Unisys India Pvt Ltd
+
+Bengaluru, India
+
+Systems Analyst
+Jun. 2023 – Sep. 2025
+• Designed and managed cloud infrastructure across Microsoft Azure, Amazon Web Services (AWS), and Google
+Cloud Platform (GCP) for enterprise deployments.
+• Developed and optimized Jenkins CI/CD pipelines reducing deployment errors by 80% and provisioning time by
+60%.
+• Implemented Infrastructure as Code (IaaC) using Terraform and Azure ARM Templates for version-controlled,
+reproducible deployments.
+• Containerized applications using Docker and deployed microservices architecture across cloud environments.
+• Deployed and managed Kubernetes clusters (AKS/EKS/GKE) reducing application deployment time by 50%.
+• Established real-time infrastructure monitoring and alerting using Prometheus, Grafana, Splunk, and Nagios with
+custom dashboards.
+• Executed monthly security patching and compliance maintenance for 100+ servers across Windows and Linux
+operating systems.
+• Managed IT Service Management (ITSM) workflows using ServiceNow with 95% ticket resolution success rate.
+
+Quess Corp
+
+Bengaluru, India
+
+Windows System Administrator
+Aug. 2021 – Jun. 2023
+• Managed Windows Server infrastructure: Active Directory, Group Policies, user access, and DNS configurations.
+• Performed system administration, maintenance, and patch management across 50+ Windows servers.
+• Executed technical troubleshooting, resolved system issues, and maintained network connectivity.
+• Documented configurations, maintained inventory, and ensured IT security policy compliance.
+
+Raj Office Solutions Pvt Ltd
+
+Bengaluru, India
+
+System Administrator
+Jan. 2019 – Aug. 2021
+• Managed IT infrastructure and system administration for Wipro client serving 200+ end-users.
+• Provided technical support, maintenance, and troubleshooting for Windows and Linux systems.
+• Coordinated vendor teams for hardware maintenance, software licensing, and system upgrades.
+• Monitored performance, identified bottlenecks, and implemented optimization measures.
+
+Fidelis Corporate Solutions Pvt Ltd
+
+Bengaluru, India
+
+Desktop Support Engineer
+Jan. 2017 – Jan. 2019
+• Provided first and second-level desktop support for 500+ Unisys users with 4-hour average resolution time.
+• Resolved hardware and software issues, performed system troubleshooting, and maintained computing systems.
+• Managed software installation, system updates, and driver installations on client workstations.
+• Documented incidents in ticketing system, maintained knowledge base, and provided technical guidance.
+
+Education
+Ballari Institute of Technology and Management (BITM)
+Bachelor of Engineering (B.E.) in Electronics and Communication Engineering
+
+Bellary, India
+2016
+
+Technical Skills
+Cloud Platforms: Microsoft Azure (Virtual Machines, Storage Accounts, VPN, Log Analytics, Entra ID, Azure
+DevOps), Amazon Web Services (EC2, S3, VPC, Security Groups, CloudWatch, IAM), Google Cloud Platform
+(Compute Engine, Cloud Storage, VPN, IAM), VMware (ESXi, vSphere)
+Operating Systems: Windows Server (2008, 2012, 2012R2, 2019, 2022, 2025), Linux Distributions (Ubuntu, RedHat,
+CentOS)
+DevOps and Automation: Continuous Integration/Continuous Deployment (CI/CD), Jenkins, GitLab CI,
+Git/GitHub, Infrastructure as Code (IaaC), Terraform, Azure ARM Templates, Docker, Kubernetes (GKE/AKS/EKS),
+Prometheus, Grafana, Nagios, Splunk, HP Morpheus, Ansible
+IT Service Management: ServiceNow, ITSM Workflows, Incident Management, Change Management
+Certifications: Microsoft Certified: Azure Administrator Associate (Certificate ID: H754-1569)
+Languages: Kannada, English, Telugu, Hindi
+
+
